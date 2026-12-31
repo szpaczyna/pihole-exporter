@@ -1,0 +1,10 @@
+.git
+.github
+assets
+dashboards
+grafana
+prometheus
+docker-compose.yml
+README.md
+**/testdata
+**/*_test.go
