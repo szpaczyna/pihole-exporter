@@ -1,0 +1,47 @@
+{
+  "domains": [
+    {
+      "domain": "ads-1.example",
+      "count": 4240
+    },
+    {
+      "domain": "ads-2.example",
+      "count": 1154
+    },
+    {
+      "domain": "ads-3.example",
+      "count": 776
+    },
+    {
+      "domain": "ads-4.example",
+      "count": 565
+    },
+    {
+      "domain": "ads-5.example",
+      "count": 518
+    },
+    {
+      "domain": "ads-6.example",
+      "count": 448
+    },
+    {
+      "domain": "ads-7.example",
+      "count": 286
+    },
+    {
+      "domain": "ads-8.example",
+      "count": 272
+    },
+    {
+      "domain": "ads-9.example",
+      "count": 272
+    },
+    {
+      "domain": "ads-10.example",
+      "count": 272
+    }
+  ],
+  "total_queries": 171531,
+  "blocked_queries": 13715,
+  "took": 0.004283428192138672
+}

@@ -1,0 +1,89 @@
+{
+  "domains": [
+    {
+      "domain": "(^|\\.)allow-1\\.example$",
+      "unicode": "(^|\\.)allow-1\\.example$",
+      "type": "allow",
+      "kind": "regex",
+      "comment": "comment",
+      "groups": [
+        0
+      ],
+      "enabled": false,
+      "id": 4,
+      "date_added": 1740128310,
+      "date_modified": 1765462803
+    },
+    {
+      "domain": "allow-2.example",
+      "unicode": "allow-2.example",
+      "type": "allow",
+      "kind": "exact",
+      "comment": "comment",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 5,
+      "date_added": 1740576592,
+      "date_modified": 1740576592
+    },
+    {
+      "domain": "allow-3.example",
+      "unicode": "allow-3.example",
+      "type": "allow",
+      "kind": "exact",
+      "comment": "comment",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 6,
+      "date_added": 1740576605,
+      "date_modified": 1740576605
+    },
+    {
+      "domain": "allow-4.example",
+      "unicode": "allow-4.example",
+      "type": "allow",
+      "kind": "exact",
+      "comment": "comment",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 8,
+      "date_added": 1756112982,
+      "date_modified": 1756112982
+    },
+    {
+      "domain": "allow-5.example",
+      "unicode": "allow-5.example",
+      "type": "allow",
+      "kind": "exact",
+      "comment": "comment",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 9,
+      "date_added": 1777612477,
+      "date_modified": 1777612477
+    },
+    {
+      "domain": "allow-6.example",
+      "unicode": "allow-6.example",
+      "type": "allow",
+      "kind": "exact",
+      "comment": "comment",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 10,
+      "date_added": 1777612511,
+      "date_modified": 1777612511
+    }
+  ],
+  "took": 0.0011699199676513672
+}

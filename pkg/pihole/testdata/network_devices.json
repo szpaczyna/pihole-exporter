@@ -1,0 +1,253 @@
+{
+  "devices": [
+    {
+      "id": 8,
+      "hwaddr": "02:00:00:00:00:01",
+      "interface": "wlan0",
+      "firstSeen": 1792320887,
+      "lastQuery": 1798705858,
+      "numQueries": 777392,
+      "macVendor": "",
+      "ips": [
+        {
+          "ip": "192.0.2.1",
+          "name": "host-1.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::1",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        },
+        {
+          "ip": "2001:db8::2",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "hwaddr": "02:00:00:00:00:02",
+      "interface": "eth0",
+      "firstSeen": 1792321086,
+      "lastQuery": 1798705843,
+      "numQueries": 556941,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.2",
+          "name": "host-2.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::3",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        },
+        {
+          "ip": "2001:db8::4",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "hwaddr": "02:00:00:00:00:03",
+      "interface": "wlan0",
+      "firstSeen": 1792320915,
+      "lastQuery": 1798705810,
+      "numQueries": 215748,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.3",
+          "name": "host-3.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "hwaddr": "02:00:00:00:00:04",
+      "interface": "wlan0",
+      "firstSeen": 1792324101,
+      "lastQuery": 1798705750,
+      "numQueries": 258538,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.4",
+          "name": "host-4.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::5",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "hwaddr": "02:00:00:00:00:05",
+      "interface": "wlan0",
+      "firstSeen": 1792321588,
+      "lastQuery": 1798705739,
+      "numQueries": 598924,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.5",
+          "name": "host-5.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::6",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "hwaddr": "02:00:00:00:00:06",
+      "interface": "wlan0",
+      "firstSeen": 1792407273,
+      "lastQuery": 1798705060,
+      "numQueries": 1406722,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.6",
+          "name": "host-6.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::7",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "hwaddr": "02:00:00:00:00:07",
+      "interface": "wlan0",
+      "firstSeen": 1792326866,
+      "lastQuery": 1798704397,
+      "numQueries": 1765,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.7",
+          "name": "host-7.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::8",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "hwaddr": "02:00:00:00:00:08",
+      "interface": "wlan0",
+      "firstSeen": 1792324040,
+      "lastQuery": 1798704156,
+      "numQueries": 212382,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.8",
+          "name": "host-8.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "192.0.2.9",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        },
+        {
+          "ip": "2001:db8::9",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "hwaddr": "02:00:00:00:00:09",
+      "interface": "lo",
+      "firstSeen": 1792407274,
+      "lastQuery": 1798704000,
+      "numQueries": 31883,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.10",
+          "name": "host-9.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::a",
+          "name": "host-9.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1795984080
+        },
+        {
+          "ip": "192.0.2.11",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "hwaddr": "02:00:00:00:00:0a",
+      "interface": "eth0",
+      "firstSeen": 1793563911,
+      "lastQuery": 1798703882,
+      "numQueries": 23283,
+      "macVendor": "Vendor",
+      "ips": [
+        {
+          "ip": "192.0.2.12",
+          "name": "host-10.lan",
+          "lastSeen": 1798705860,
+          "nameUpdated": 1798705860
+        },
+        {
+          "ip": "2001:db8::b",
+          "name": null,
+          "lastSeen": 1798705860,
+          "nameUpdated": 0
+        }
+      ]
+    }
+  ],
+  "took": 0.0060617923736572266
+}

@@ -1,0 +1,32 @@
+{
+  "host": {
+    "uname": {
+      "domainname": "(none)",
+      "machine": "aarch64",
+      "nodename": "pihole",
+      "release": "7.0.0-1024-raspi",
+      "sysname": "Linux",
+      "version": "#24-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 17:46:38 UTC 2026"
+    },
+    "model": "Raspberry Pi 3 Model B Plus Rev 1.3",
+    "dmi": {
+      "bios": {
+        "vendor": null
+      },
+      "board": {
+        "name": null,
+        "vendor": null,
+        "version": null
+      },
+      "product": {
+        "name": null,
+        "family": null,
+        "version": null
+      },
+      "sys": {
+        "vendor": null
+      }
+    }
+  },
+  "took": 0.0004885196685791016
+}

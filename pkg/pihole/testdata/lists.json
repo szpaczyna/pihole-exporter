@@ -1,0 +1,209 @@
+{
+  "lists": [
+    {
+      "address": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "comment": "Migrated from /etc/pihole/adlists.list",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 1,
+      "date_added": 1740086725,
+      "date_modified": 1740086725,
+      "type": "block",
+      "date_updated": 1798341544,
+      "number": 86049,
+      "invalid_domains": 1,
+      "abp_entries": 0,
+      "status": 1
+    },
+    {
+      "address": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
+      "comment": "Migrated from /etc/pihole/adlists.list",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 3,
+      "date_added": 1740088622,
+      "date_modified": 1740135629,
+      "type": "block",
+      "date_updated": 1798341546,
+      "number": 124110,
+      "invalid_domains": 0,
+      "abp_entries": 124110,
+      "status": 1
+    },
+    {
+      "address": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
+      "comment": "Migrated from /etc/pihole/adlists.list",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 4,
+      "date_added": 1740088622,
+      "date_modified": 1740089206,
+      "type": "block",
+      "date_updated": 1798341547,
+      "number": 52316,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 1
+    },
+    {
+      "address": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
+      "comment": "Migrated from /etc/pihole/adlists.list",
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 5,
+      "date_added": 1740088622,
+      "date_modified": 1744622360,
+      "type": "block",
+      "date_updated": 1792417326,
+      "number": 57,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 2
+    },
+    {
+      "address": "https://v.firebog.net/hosts/static/w3kbl.txt",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 6,
+      "date_added": 1740088622,
+      "date_modified": 1740088622,
+      "type": "block",
+      "date_updated": 1797736749,
+      "number": 355,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 2
+    },
+    {
+      "address": "https://adaway.org/hosts.txt",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 7,
+      "date_added": 1740088622,
+      "date_modified": 1744622144,
+      "type": "block",
+      "date_updated": 1797736750,
+      "number": 6538,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 2
+    },
+    {
+      "address": "https://v.firebog.net/hosts/Admiral.txt",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 9,
+      "date_added": 1740088622,
+      "date_modified": 1740088622,
+      "type": "block",
+      "date_updated": 1798341550,
+      "number": 1622,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 1
+    },
+    {
+      "address": "https://v.firebog.net/hosts/Easyprivacy.txt",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 10,
+      "date_added": 1740088622,
+      "date_modified": 1740088622,
+      "type": "block",
+      "date_updated": 1798341551,
+      "number": 43736,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 1
+    },
+    {
+      "address": "https://v.firebog.net/hosts/Prigent-Ads.txt",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 11,
+      "date_added": 1740088622,
+      "date_modified": 1740088622,
+      "type": "block",
+      "date_updated": 1798341552,
+      "number": 4270,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 1
+    },
+    {
+      "address": "https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 12,
+      "date_added": 1740088622,
+      "date_modified": 1744622364,
+      "type": "block",
+      "date_updated": 1792417332,
+      "number": 42531,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 2
+    },
+    {
+      "address": "https://big.oisd.nl",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 13,
+      "date_added": 1740088622,
+      "date_modified": 1791363743,
+      "type": "block",
+      "date_updated": 1798341556,
+      "number": 218629,
+      "invalid_domains": 0,
+      "abp_entries": 218629,
+      "status": 1
+    },
+    {
+      "address": "https://v.firebog.net/hosts/Easylist.txt",
+      "comment": null,
+      "groups": [
+        0
+      ],
+      "enabled": true,
+      "id": 14,
+      "date_added": 1740089741,
+      "date_modified": 1740135655,
+      "type": "block",
+      "date_updated": 1798341557,
+      "number": 51181,
+      "invalid_domains": 0,
+      "abp_entries": 0,
+      "status": 1
+    }
+  ],
+  "took": 0.0015892982482910156
+}

@@ -1,0 +1,107 @@
+{
+  "metrics": {
+    "dns": {
+      "cache": {
+        "size": 10000,
+        "inserted": 496364,
+        "evicted": 0,
+        "expired": 863,
+        "immortal": 68,
+        "content": [
+          {
+            "type": 0,
+            "name": "OTHER",
+            "count": {
+              "valid": 16,
+              "stale": 0
+            }
+          },
+          {
+            "type": 1,
+            "name": "A",
+            "count": {
+              "valid": 126,
+              "stale": 552
+            }
+          },
+          {
+            "type": 28,
+            "name": "AAAA",
+            "count": {
+              "valid": 35,
+              "stale": 69
+            }
+          },
+          {
+            "type": 5,
+            "name": "CNAME",
+            "count": {
+              "valid": 132,
+              "stale": 105
+            }
+          },
+          {
+            "type": 65,
+            "name": "HTTPS",
+            "count": {
+              "valid": 16,
+              "stale": 99
+            }
+          },
+          {
+            "type": 6,
+            "name": "SOA",
+            "count": {
+              "valid": 23,
+              "stale": 38
+            }
+          },
+          {
+            "type": 16,
+            "name": "TXT",
+            "count": {
+              "valid": 1,
+              "stale": 0
+            }
+          },
+          {
+            "type": 2,
+            "name": "NS",
+            "count": {
+              "valid": 13,
+              "stale": 0
+            }
+          }
+        ]
+      },
+      "replies": {
+        "local": 226561,
+        "forwarded": 228694,
+        "optimized": 144973,
+        "unanswered": 11,
+        "auth": 0,
+        "sum": 600239
+      }
+    },
+    "dhcp": {
+      "ack": 0,
+      "decline": 0,
+      "discover": 0,
+      "inform": 0,
+      "nak": 0,
+      "offer": 0,
+      "release": 0,
+      "request": 0,
+      "noanswer": 0,
+      "bootp": 0,
+      "pxe": 0,
+      "leases": {
+        "allocated_4": 0,
+        "pruned_4": 0,
+        "allocated_6": 0,
+        "pruned_6": 0
+      }
+    }
+  },
+  "took": 0.000903606414794922
+}
