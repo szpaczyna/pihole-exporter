@@ -9,7 +9,6 @@ ENV CGO_ENABLED=0
 RUN GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags="-s -w -X main.version=${VERSION}" -o /out/pihole-exporter ./cmd/exporter
 
 FROM alpine:3.25
-RUN apk add --no-cache ca-certificates
 COPY --from=builder /out/pihole-exporter /usr/bin/pihole-exporter
 RUN chmod 0755 /usr/bin/pihole-exporter
 USER 65532:65532

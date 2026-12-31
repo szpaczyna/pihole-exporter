@@ -196,6 +196,8 @@ export PIHOLE_PASSWORD=your-app-password
 
 ## Grafana dashboard
 
+![Pi-hole dashboard: overview, DNS queries and query breakdown rows](assets/dashboard.png)
+
 The dashboard is in [`dashboards/pihole-exporter.json`](dashboards/pihole-exporter.json) (uid `pihole-exporter`, title `Pi-hole`). It has a panel for every exported metric family. It uses the classic dashboard JSON model with `schemaVersion` 42, needs Grafana 12 or newer, and was tested with Grafana 13.4.1.
 
 To import it through the UI, open **Dashboards > New > Import**, upload the JSON file and pick your Prometheus datasource when Grafana asks for it. To switch to a different Prometheus datasource later, use the **Datasource** dropdown at the top of the dashboard and save.
