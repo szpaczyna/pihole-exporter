@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/szpaczyna/pihole-exporter/compare/v0.1.0...v0.1.1) (2026-12-31)
+
+
+### CI/CD
+
+* drop the no-op v prefix strip from the release version ([#5](https://github.com/szpaczyna/pihole-exporter/issues/5)) ([85f028a](https://github.com/szpaczyna/pihole-exporter/commit/85f028abd2e00ee5ec8a64ac4d77fe4a8844ba90931a6eb9b6f5f66da5c999db))
+
 ## 0.1.0 (2026-12-31)
 
 
