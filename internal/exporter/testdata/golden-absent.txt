@@ -1,0 +1,2 @@
+pihole_blocking_timer_seconds
+pihole_dhcp_lease

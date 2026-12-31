@@ -1,0 +1,47 @@
+{
+  "domains": [
+    {
+      "domain": "example-1.com",
+      "count": 2885
+    },
+    {
+      "domain": "example-2.com",
+      "count": 2883
+    },
+    {
+      "domain": "example-3.com",
+      "count": 785
+    },
+    {
+      "domain": "example-4.com",
+      "count": 781
+    },
+    {
+      "domain": "example-5.com",
+      "count": 749
+    },
+    {
+      "domain": "example-6.com",
+      "count": 699
+    },
+    {
+      "domain": "example-7.com",
+      "count": 592
+    },
+    {
+      "domain": "example-8.com",
+      "count": 577
+    },
+    {
+      "domain": "example-9.com",
+      "count": 544
+    },
+    {
+      "domain": "example-10.com",
+      "count": 544
+    }
+  ],
+  "total_queries": 171531,
+  "blocked_queries": 13715,
+  "took": 0.004998445510864258
+}

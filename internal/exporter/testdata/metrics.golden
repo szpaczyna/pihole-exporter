@@ -1,0 +1,326 @@
+# HELP pihole_ads_blocked_total Total ads blocked
+# TYPE pihole_ads_blocked_total gauge
+pihole_ads_blocked_total 13715
+# HELP pihole_ads_percentage Percentage of queries blocked
+# TYPE pihole_ads_percentage gauge
+pihole_ads_percentage 7.995639324188232
+# HELP pihole_blocking_enabled Whether blocking is enabled (1=yes, 0=no)
+# TYPE pihole_blocking_enabled gauge
+pihole_blocking_enabled 1
+# HELP pihole_clients_ever_seen Total clients ever seen
+# TYPE pihole_clients_ever_seen gauge
+pihole_clients_ever_seen 27
+# HELP pihole_database_queries Queries in database
+# TYPE pihole_database_queries gauge
+pihole_database_queries 171531
+# HELP pihole_database_queries_disk Queries in on-disk database
+# TYPE pihole_database_queries_disk gauge
+pihole_database_queries_disk 7.739746e+06
+# HELP pihole_database_size_bytes FTL database size
+# TYPE pihole_database_size_bytes gauge
+pihole_database_size_bytes 5.61344512e+08
+# HELP pihole_dhcp_leases_total Number of active DHCP leases
+# TYPE pihole_dhcp_leases_total gauge
+pihole_dhcp_leases_total 0
+# HELP pihole_dhcp_messages DHCP messages by type since FTL start
+# TYPE pihole_dhcp_messages gauge
+pihole_dhcp_messages{type="ack"} 0
+pihole_dhcp_messages{type="bootp"} 0
+pihole_dhcp_messages{type="decline"} 0
+pihole_dhcp_messages{type="discover"} 0
+pihole_dhcp_messages{type="inform"} 0
+pihole_dhcp_messages{type="nak"} 0
+pihole_dhcp_messages{type="noanswer"} 0
+pihole_dhcp_messages{type="offer"} 0
+pihole_dhcp_messages{type="pxe"} 0
+pihole_dhcp_messages{type="release"} 0
+pihole_dhcp_messages{type="request"} 0
+# HELP pihole_dns_cache_evicted DNS cache entries evicted before expiry since FTL start
+# TYPE pihole_dns_cache_evicted gauge
+pihole_dns_cache_evicted 0
+# HELP pihole_dns_cache_expired DNS cache entries expired since FTL start
+# TYPE pihole_dns_cache_expired gauge
+pihole_dns_cache_expired 863
+# HELP pihole_dns_cache_immortal DNS cache entries that never expire
+# TYPE pihole_dns_cache_immortal gauge
+pihole_dns_cache_immortal 68
+# HELP pihole_dns_cache_inserted DNS cache insertions since FTL start
+# TYPE pihole_dns_cache_inserted gauge
+pihole_dns_cache_inserted 496364
+# HELP pihole_dns_cache_size DNS cache size
+# TYPE pihole_dns_cache_size gauge
+pihole_dns_cache_size 10000
+# HELP pihole_dns_queries_total Total DNS queries
+# TYPE pihole_dns_queries_total gauge
+pihole_dns_queries_total 171531
+# HELP pihole_dns_replies DNS replies by type since FTL start
+# TYPE pihole_dns_replies gauge
+pihole_dns_replies{type="auth"} 0
+pihole_dns_replies{type="forwarded"} 228694
+pihole_dns_replies{type="local"} 226561
+pihole_dns_replies{type="optimized"} 144973
+pihole_dns_replies{type="unanswered"} 11
+# HELP pihole_domains_allow_total Allowlisted domains
+# TYPE pihole_domains_allow_total gauge
+pihole_domains_allow_total 6
+# HELP pihole_domains_blocked Domains on blocklist (gravity)
+# TYPE pihole_domains_blocked gauge
+pihole_domains_blocked 513757
+# HELP pihole_domains_deny_total Denylisted domains
+# TYPE pihole_domains_deny_total gauge
+pihole_domains_deny_total 3
+# HELP pihole_exporter_build_info Exporter build info (value=1)
+# TYPE pihole_exporter_build_info gauge
+pihole_exporter_build_info{goversion="go-test",version="test"} 1
+# HELP pihole_exporter_endpoint_up Whether the last request to a Pi-hole API endpoint succeeded (1/0)
+# TYPE pihole_exporter_endpoint_up gauge
+pihole_exporter_endpoint_up{endpoint="dhcp_leases"} 1
+pihole_exporter_endpoint_up{endpoint="dns_blocking"} 1
+pihole_exporter_endpoint_up{endpoint="domains_allow"} 1
+pihole_exporter_endpoint_up{endpoint="domains_deny"} 1
+pihole_exporter_endpoint_up{endpoint="groups"} 1
+pihole_exporter_endpoint_up{endpoint="info_database"} 1
+pihole_exporter_endpoint_up{endpoint="info_ftl"} 1
+pihole_exporter_endpoint_up{endpoint="info_messages_count"} 1
+pihole_exporter_endpoint_up{endpoint="info_metrics"} 1
+pihole_exporter_endpoint_up{endpoint="info_sensors"} 1
+pihole_exporter_endpoint_up{endpoint="info_system"} 1
+pihole_exporter_endpoint_up{endpoint="info_version"} 1
+pihole_exporter_endpoint_up{endpoint="lists"} 1
+pihole_exporter_endpoint_up{endpoint="network_devices"} 1
+pihole_exporter_endpoint_up{endpoint="stats_summary"} 1
+pihole_exporter_endpoint_up{endpoint="stats_top_clients"} 1
+pihole_exporter_endpoint_up{endpoint="stats_top_clients_blocked"} 1
+pihole_exporter_endpoint_up{endpoint="stats_top_domains"} 1
+pihole_exporter_endpoint_up{endpoint="stats_top_domains_blocked"} 1
+pihole_exporter_endpoint_up{endpoint="stats_upstreams"} 1
+# HELP pihole_exporter_scrape_duration_seconds Time taken to scrape Pi-hole
+# TYPE pihole_exporter_scrape_duration_seconds gauge
+pihole_exporter_scrape_duration_seconds 0
+# HELP pihole_exporter_scrape_success Whether last scrape succeeded (1/0)
+# TYPE pihole_exporter_scrape_success gauge
+pihole_exporter_scrape_success 1
+# HELP pihole_ftl_cpu_usage_percent FTL CPU usage percentage
+# TYPE pihole_ftl_cpu_usage_percent gauge
+pihole_ftl_cpu_usage_percent 0.22499999403953552
+# HELP pihole_ftl_database_clients Clients in database
+# TYPE pihole_ftl_database_clients gauge
+pihole_ftl_database_clients 0
+# HELP pihole_ftl_database_domains_allowed Allowed domains in database
+# TYPE pihole_ftl_database_domains_allowed gauge
+pihole_ftl_database_domains_allowed 5
+# HELP pihole_ftl_database_domains_denied Denied domains in database
+# TYPE pihole_ftl_database_domains_denied gauge
+pihole_ftl_database_domains_denied 3
+# HELP pihole_ftl_database_gravity Gravity database entries
+# TYPE pihole_ftl_database_gravity gauge
+pihole_ftl_database_gravity 513757
+# HELP pihole_ftl_database_groups Groups in database
+# TYPE pihole_ftl_database_groups gauge
+pihole_ftl_database_groups 1
+# HELP pihole_ftl_database_lists Lists in database
+# TYPE pihole_ftl_database_lists gauge
+pihole_ftl_database_lists 12
+# HELP pihole_ftl_database_regex_allowed Allowed regex filters in database
+# TYPE pihole_ftl_database_regex_allowed gauge
+pihole_ftl_database_regex_allowed 1
+# HELP pihole_ftl_database_regex_denied Denied regex filters in database
+# TYPE pihole_ftl_database_regex_denied gauge
+pihole_ftl_database_regex_denied 0
+# HELP pihole_ftl_memory_usage_percent FTL memory usage percentage
+# TYPE pihole_ftl_memory_usage_percent gauge
+pihole_ftl_memory_usage_percent 8.08425521850586
+# HELP pihole_ftl_pid FTL process ID
+# TYPE pihole_ftl_pid gauge
+pihole_ftl_pid 1224
+# HELP pihole_ftl_uptime_seconds FTL uptime in seconds
+# TYPE pihole_ftl_uptime_seconds gauge
+pihole_ftl_uptime_seconds 676488.463243532
+# HELP pihole_gravity_last_update_timestamp_seconds Unix time of the last gravity update
+# TYPE pihole_gravity_last_update_timestamp_seconds gauge
+pihole_gravity_last_update_timestamp_seconds 1.798341557e+09
+# HELP pihole_gravity_lists_total Number of configured adlists
+# TYPE pihole_gravity_lists_total gauge
+pihole_gravity_lists_total 12
+# HELP pihole_groups_total Number of groups
+# TYPE pihole_groups_total gauge
+pihole_groups_total 1
+# HELP pihole_messages_total System messages/warnings
+# TYPE pihole_messages_total gauge
+pihole_messages_total 0
+# HELP pihole_network_devices_total Discovered network devices
+# TYPE pihole_network_devices_total gauge
+pihole_network_devices_total 10
+# HELP pihole_queries_cached Queries answered from cache
+# TYPE pihole_queries_cached gauge
+pihole_queries_cached 92834
+# HELP pihole_queries_forwarded Queries forwarded to upstream
+# TYPE pihole_queries_forwarded gauge
+pihole_queries_forwarded 64760
+# HELP pihole_query_frequency DNS queries per second
+# TYPE pihole_query_frequency gauge
+pihole_query_frequency 0.8333333333333334
+# HELP pihole_query_status Query count by status
+# TYPE pihole_query_status gauge
+pihole_query_status{status="CACHE"} 74840
+pihole_query_status{status="CACHE_STALE"} 17994
+pihole_query_status{status="DBBUSY"} 0
+pihole_query_status{status="DENYLIST"} 16
+pihole_query_status{status="DENYLIST_CNAME"} 0
+pihole_query_status{status="EXTERNAL_BLOCKED_EDE15"} 0
+pihole_query_status{status="EXTERNAL_BLOCKED_IP"} 0
+pihole_query_status{status="EXTERNAL_BLOCKED_NULL"} 0
+pihole_query_status{status="EXTERNAL_BLOCKED_NXRA"} 0
+pihole_query_status{status="FORWARDED"} 64753
+pihole_query_status{status="GRAVITY"} 12729
+pihole_query_status{status="GRAVITY_CNAME"} 10
+pihole_query_status{status="IN_PROGRESS"} 222
+pihole_query_status{status="REGEX"} 0
+pihole_query_status{status="REGEX_CNAME"} 0
+pihole_query_status{status="RETRIED"} 7
+pihole_query_status{status="RETRIED_DNSSEC"} 0
+pihole_query_status{status="SPECIAL_DOMAIN"} 960
+pihole_query_status{status="UNKNOWN"} 0
+# HELP pihole_query_type Query count by type
+# TYPE pihole_query_type gauge
+pihole_query_type{type="A"} 92763
+pihole_query_type{type="AAAA"} 69680
+pihole_query_type{type="ANY"} 0
+pihole_query_type{type="DNSKEY"} 0
+pihole_query_type{type="DS"} 0
+pihole_query_type{type="HTTPS"} 8358
+pihole_query_type{type="MX"} 0
+pihole_query_type{type="NAPTR"} 0
+pihole_query_type{type="NS"} 0
+pihole_query_type{type="OTHER"} 2
+pihole_query_type{type="PTR"} 496
+pihole_query_type{type="RRSIG"} 0
+pihole_query_type{type="SOA"} 3
+pihole_query_type{type="SRV"} 20
+pihole_query_type{type="SVCB"} 184
+pihole_query_type{type="TXT"} 25
+# HELP pihole_reply_type Reply count by type
+# TYPE pihole_reply_type gauge
+pihole_reply_type{type="BLOB"} 1069
+pihole_reply_type{type="CNAME"} 10529
+pihole_reply_type{type="DNSSEC"} 0
+pihole_reply_type{type="DOMAIN"} 328
+pihole_reply_type{type="IP"} 89465
+pihole_reply_type{type="NODATA"} 38331
+pihole_reply_type{type="NONE"} 0
+pihole_reply_type{type="NOTIMP"} 0
+pihole_reply_type{type="NXDOMAIN"} 1074
+pihole_reply_type{type="OTHER"} 0
+pihole_reply_type{type="REFUSED"} 0
+pihole_reply_type{type="RRNAME"} 0
+pihole_reply_type{type="SERVFAIL"} 0
+pihole_reply_type{type="UNKNOWN"} 30735
+# HELP pihole_system_cpu_usage_percent CPU usage percentage
+# TYPE pihole_system_cpu_usage_percent gauge
+pihole_system_cpu_usage_percent 0.4000000059604645
+# HELP pihole_system_load1 System load average over 1 minute
+# TYPE pihole_system_load1 gauge
+pihole_system_load1 0.16748046875
+# HELP pihole_system_load15 System load average over 15 minutes
+# TYPE pihole_system_load15 gauge
+pihole_system_load15 0.04931640625
+# HELP pihole_system_load5 System load average over 5 minutes
+# TYPE pihole_system_load5 gauge
+pihole_system_load5 0.07470703125
+# HELP pihole_system_memory_usage_percent Memory usage percentage
+# TYPE pihole_system_memory_usage_percent gauge
+pihole_system_memory_usage_percent 31.811409621761904
+# HELP pihole_system_temperature_celsius CPU temperature
+# TYPE pihole_system_temperature_celsius gauge
+pihole_system_temperature_celsius 47.774
+# HELP pihole_system_temperature_hot_limit_celsius CPU temperature hot limit
+# TYPE pihole_system_temperature_hot_limit_celsius gauge
+pihole_system_temperature_hot_limit_celsius 60
+# HELP pihole_system_uptime_seconds System uptime in seconds
+# TYPE pihole_system_uptime_seconds gauge
+pihole_system_uptime_seconds 1.527897e+06
+# HELP pihole_top_ads Top blocked domain count
+# TYPE pihole_top_ads gauge
+pihole_top_ads{domain="ads-1.example"} 4240
+pihole_top_ads{domain="ads-10.example"} 272
+pihole_top_ads{domain="ads-2.example"} 1154
+pihole_top_ads{domain="ads-3.example"} 776
+pihole_top_ads{domain="ads-4.example"} 565
+pihole_top_ads{domain="ads-5.example"} 518
+pihole_top_ads{domain="ads-6.example"} 448
+pihole_top_ads{domain="ads-7.example"} 286
+pihole_top_ads{domain="ads-8.example"} 272
+pihole_top_ads{domain="ads-9.example"} 272
+# HELP pihole_top_queries Top permitted domain query count
+# TYPE pihole_top_queries gauge
+pihole_top_queries{domain="example-1.com"} 2885
+pihole_top_queries{domain="example-10.com"} 544
+pihole_top_queries{domain="example-2.com"} 2883
+pihole_top_queries{domain="example-3.com"} 785
+pihole_top_queries{domain="example-4.com"} 781
+pihole_top_queries{domain="example-5.com"} 749
+pihole_top_queries{domain="example-6.com"} 699
+pihole_top_queries{domain="example-7.com"} 592
+pihole_top_queries{domain="example-8.com"} 577
+pihole_top_queries{domain="example-9.com"} 544
+# HELP pihole_top_sources Top client query count
+# TYPE pihole_top_sources gauge
+pihole_top_sources{client="192.0.2.1",name="host-1.lan"} 11864
+pihole_top_sources{client="192.0.2.13",name="host-11.lan"} 9543
+pihole_top_sources{client="192.0.2.14",name="host-12.lan"} 3347
+pihole_top_sources{client="192.0.2.15",name="host-13.lan"} 610
+pihole_top_sources{client="192.0.2.2",name="host-2.lan"} 8977
+pihole_top_sources{client="192.0.2.3",name="host-3.lan"} 2893
+pihole_top_sources{client="192.0.2.4",name="host-4.lan"} 7788
+pihole_top_sources{client="192.0.2.5",name="host-5.lan"} 35355
+pihole_top_sources{client="192.0.2.6",name="host-6.lan"} 51300
+pihole_top_sources{client="192.0.2.8",name="host-8.lan"} 39180
+# HELP pihole_top_sources_blocked Top blocked client count
+# TYPE pihole_top_sources_blocked gauge
+pihole_top_sources_blocked{client="192.0.2.1",name="host-1.lan"} 1962
+pihole_top_sources_blocked{client="192.0.2.13",name="host-11.lan"} 7919
+pihole_top_sources_blocked{client="192.0.2.14",name="host-12.lan"} 1132
+pihole_top_sources_blocked{client="192.0.2.16",name="host-14.lan"} 16
+pihole_top_sources_blocked{client="192.0.2.17",name=""} 2
+pihole_top_sources_blocked{client="192.0.2.2",name="host-2.lan"} 2683
+pihole_top_sources_blocked{client="192.0.2.3",name="host-3.lan"} 1
+# HELP pihole_unique_clients Unique active clients
+# TYPE pihole_unique_clients gauge
+pihole_unique_clients 18
+# HELP pihole_unique_domains Unique domains queried
+# TYPE pihole_unique_domains gauge
+pihole_unique_domains 4838
+# HELP pihole_update_available Whether a newer version is available (1=yes, 0=no)
+# TYPE pihole_update_available gauge
+pihole_update_available{component="core"} 1
+pihole_update_available{component="ftl"} 1
+# HELP pihole_upstream_queries Queries sent to upstream
+# TYPE pihole_upstream_queries gauge
+pihole_upstream_queries{name="blocklist",port="-1",upstream="blocklist"} 13715
+pihole_upstream_queries{name="cache",port="-1",upstream="cache"} 92834
+pihole_upstream_queries{name="dns.google",port="53",upstream="8.8.4.4"} 64
+pihole_upstream_queries{name="dns.google",port="53",upstream="8.8.8.8"} 44
+pihole_upstream_queries{name="one.one.one.one",port="53",upstream="1.0.0.1"} 926
+pihole_upstream_queries{name="one.one.one.one",port="53",upstream="1.1.1.1"} 2320
+pihole_upstream_queries{name="router.lan",port="53",upstream="192.0.2.18"} 61405
+# HELP pihole_upstream_response_time_seconds Upstream avg response time
+# TYPE pihole_upstream_response_time_seconds gauge
+pihole_upstream_response_time_seconds{name="blocklist",port="-1",upstream="blocklist"} 0
+pihole_upstream_response_time_seconds{name="cache",port="-1",upstream="cache"} 0
+pihole_upstream_response_time_seconds{name="dns.google",port="53",upstream="8.8.4.4"} 0.041921609513303065
+pihole_upstream_response_time_seconds{name="dns.google",port="53",upstream="8.8.8.8"} 0.0415598361016688
+pihole_upstream_response_time_seconds{name="one.one.one.one",port="53",upstream="1.0.0.1"} 0.02150534898260214
+pihole_upstream_response_time_seconds{name="one.one.one.one",port="53",upstream="1.1.1.1"} 0.01991441043162304
+pihole_upstream_response_time_seconds{name="router.lan",port="53",upstream="192.0.2.18"} 0.0023756352745823352
+# HELP pihole_upstream_response_time_stddev_seconds Upstream response time standard deviation
+# TYPE pihole_upstream_response_time_stddev_seconds gauge
+pihole_upstream_response_time_stddev_seconds{name="blocklist",port="-1",upstream="blocklist"} 0
+pihole_upstream_response_time_stddev_seconds{name="cache",port="-1",upstream="cache"} 0
+pihole_upstream_response_time_stddev_seconds{name="dns.google",port="53",upstream="8.8.4.4"} 0.0009482788039985094
+pihole_upstream_response_time_stddev_seconds{name="dns.google",port="53",upstream="8.8.8.8"} 0.000669786266966877
+pihole_upstream_response_time_stddev_seconds{name="one.one.one.one",port="53",upstream="1.0.0.1"} 0.0010842797312063655
+pihole_upstream_response_time_stddev_seconds{name="one.one.one.one",port="53",upstream="1.1.1.1"} 0.0002140557509658529
+pihole_upstream_response_time_stddev_seconds{name="router.lan",port="53",upstream="192.0.2.18"} 3.6095975061454334e-05
+# HELP pihole_version_info Version info (value=1)
+# TYPE pihole_version_info gauge
+pihole_version_info{core="v6.5",ftl="v6.8",web="null"} 1

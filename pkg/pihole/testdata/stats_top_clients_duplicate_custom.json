@@ -1,0 +1,1 @@
+{"clients":[{"name":"host-1.lan","ip":"192.0.2.1","count":100},{"name":"host-1.lan","ip":"192.0.2.1","count":50},{"name":"host-2.lan","ip":"192.0.2.2","count":10}],"total_queries":160,"blocked_queries":0,"took":0.0003}

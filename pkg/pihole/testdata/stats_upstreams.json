@@ -1,0 +1,77 @@
+{
+  "upstreams": [
+    {
+      "ip": "blocklist",
+      "name": "blocklist",
+      "port": -1,
+      "count": 13715,
+      "statistics": {
+        "response": 0,
+        "variance": 0
+      }
+    },
+    {
+      "ip": "cache",
+      "name": "cache",
+      "port": -1,
+      "count": 92834,
+      "statistics": {
+        "response": 0,
+        "variance": 0
+      }
+    },
+    {
+      "ip": "192.0.2.18",
+      "name": "router.lan",
+      "port": 53,
+      "count": 61405,
+      "statistics": {
+        "response": 0.0023756352745823352,
+        "variance": 3.6095975061454334e-05
+      }
+    },
+    {
+      "ip": "1.1.1.1",
+      "name": "one.one.one.one",
+      "port": 53,
+      "count": 2320,
+      "statistics": {
+        "response": 0.01991441043162304,
+        "variance": 0.0002140557509658529
+      }
+    },
+    {
+      "ip": "1.0.0.1",
+      "name": "one.one.one.one",
+      "port": 53,
+      "count": 926,
+      "statistics": {
+        "response": 0.02150534898260214,
+        "variance": 0.0010842797312063655
+      }
+    },
+    {
+      "ip": "8.8.4.4",
+      "name": "dns.google",
+      "port": 53,
+      "count": 64,
+      "statistics": {
+        "response": 0.041921609513303065,
+        "variance": 0.0009482788039985094
+      }
+    },
+    {
+      "ip": "8.8.8.8",
+      "name": "dns.google",
+      "port": 53,
+      "count": 44,
+      "statistics": {
+        "response": 0.0415598361016688,
+        "variance": 0.000669786266966877
+      }
+    }
+  ],
+  "total_queries": 171531,
+  "forwarded_queries": 64760,
+  "took": 0.000387430191040039
+}

@@ -1,0 +1,42 @@
+{
+  "clients": [
+    {
+      "name": "host-11.lan",
+      "ip": "192.0.2.13",
+      "count": 7919
+    },
+    {
+      "name": "host-2.lan",
+      "ip": "192.0.2.2",
+      "count": 2683
+    },
+    {
+      "name": "host-1.lan",
+      "ip": "192.0.2.1",
+      "count": 1962
+    },
+    {
+      "name": "host-12.lan",
+      "ip": "192.0.2.14",
+      "count": 1132
+    },
+    {
+      "name": "host-14.lan",
+      "ip": "192.0.2.16",
+      "count": 16
+    },
+    {
+      "name": "",
+      "ip": "192.0.2.17",
+      "count": 2
+    },
+    {
+      "name": "host-3.lan",
+      "ip": "192.0.2.3",
+      "count": 1
+    }
+  ],
+  "total_queries": 171531,
+  "blocked_queries": 13715,
+  "took": 0.00029778480529785156
+}

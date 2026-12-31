@@ -1,0 +1,25 @@
+{
+  "size": 561344512,
+  "type": "Regular file",
+  "mode": "rw-r-----",
+  "atime": 1798703340,
+  "mtime": 1798703340,
+  "ctime": 1798703340,
+  "owner": {
+    "user": {
+      "uid": 998,
+      "name": "pihole",
+      "info": ""
+    },
+    "group": {
+      "gid": 1004,
+      "name": "pihole"
+    }
+  },
+  "queries": 171531,
+  "earliest_timestamp": 1798619400,
+  "queries_disk": 7739746,
+  "earliest_timestamp_disk": 1790820840,
+  "sqlite_version": "3.53.3",
+  "took": 0.000557422637939453
+}

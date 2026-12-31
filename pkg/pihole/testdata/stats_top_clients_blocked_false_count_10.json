@@ -1,0 +1,57 @@
+{
+  "clients": [
+    {
+      "name": "host-6.lan",
+      "ip": "192.0.2.6",
+      "count": 51300
+    },
+    {
+      "name": "host-8.lan",
+      "ip": "192.0.2.8",
+      "count": 39180
+    },
+    {
+      "name": "host-5.lan",
+      "ip": "192.0.2.5",
+      "count": 35355
+    },
+    {
+      "name": "host-1.lan",
+      "ip": "192.0.2.1",
+      "count": 11864
+    },
+    {
+      "name": "host-11.lan",
+      "ip": "192.0.2.13",
+      "count": 9543
+    },
+    {
+      "name": "host-2.lan",
+      "ip": "192.0.2.2",
+      "count": 8977
+    },
+    {
+      "name": "host-4.lan",
+      "ip": "192.0.2.4",
+      "count": 7788
+    },
+    {
+      "name": "host-12.lan",
+      "ip": "192.0.2.14",
+      "count": 3347
+    },
+    {
+      "name": "host-3.lan",
+      "ip": "192.0.2.3",
+      "count": 2893
+    },
+    {
+      "name": "host-13.lan",
+      "ip": "192.0.2.15",
+      "count": 610
+    }
+  ],
+  "total_queries": 171531,
+  "blocked_queries": 13715,
+  "took": 0.00019621849060058594
+}

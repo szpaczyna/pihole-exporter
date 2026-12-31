@@ -1,0 +1,13 @@
+{
+  "groups": [
+    {
+      "name": "Default",
+      "comment": "The default group",
+      "enabled": true,
+      "id": 0,
+      "date_added": 1740086725,
+      "date_modified": 1740086725
+    }
+  ],
+  "took": 0.0006585121154785156
+}
